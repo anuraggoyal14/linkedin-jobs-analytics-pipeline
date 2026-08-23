@@ -1,0 +1,5 @@
+﻿{
+  "--S3_RAW_PATH": "s3://your-linkedin-jobs-data-lake/raw",
+  "--S3_PROCESSED_PATH": "s3://your-linkedin-jobs-data-lake/processed"
+}
+
